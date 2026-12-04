@@ -1,0 +1,48 @@
+/* Element Selector */
+body {
+    background-color: #fffbea;
+    font-family: Arial;
+}
+
+/* ID Selector */
+#heading {
+    color: brown;
+    text-align: center;
+}
+
+/* Class Selector */
+.profile {
+    background-color: white;
+    padding: 15px;
+    margin: 15px;
+}
+
+/* Combined Selector */
+.profile h2 {
+    color: orange;
+}
+
+/* Attribute Selector */
+input[type="text"] {
+    border: 2px solid orange;
+    padding: 8px;
+}
+
+/* Specificity */
+p {
+    color: gray;
+}
+
+.highlight {
+    color: orange;
+}
+
+#special {
+    color: brown;
+}
+
+/* Inheritance */
+.hobbies {
+    color: brown;
+    font-size: 18px;
+}
