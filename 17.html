@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>College Activity Hub</title>
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial;
+    background-color: #fdf6f9;
+    color: #493653;
+    margin: 0;
+}
+
+header, footer {
+    background-color: #cdb4db;
+    text-align: center;
+    padding: 15px;
+}
+
+nav {
+    background-color: #e8dff5;
+    text-align: center;
+    padding: 12px;
+}
+
+nav a {
+    margin: 10px;
+    color: #493653;
+    text-decoration: none;
+    transition: 0.5s;
+}
+
+nav a:hover {
+    color: #d16b91;
+}
+
+main {
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.info, .activity {
+    background-color: white;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.welcome {
+    text-align: center;
+    animation: move 2s infinite alternate;
+}
+
+@keyframes move {
+    to { transform: translateY(5px); }
+}
+
+.title {
+    text-align: center;
+}
+
+.title::after {
+    content: "";
+    display: block;
+    width: 50px;
+    height: 3px;
+    background: #d16b91;
+    margin: 5px auto;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+}
+
+.activity {
+    transition: 0.5s;
+}
+
+.activity:hover {
+    transform: scale(1.05);
+}
+
+button {
+    background-color: #b8cde0;
+    padding: 8px 15px;
+    border: none;
+    border-radius: 10px;
+    transition: 0.5s;
+}
+
+button:hover {
+    background-color: #d16b91;
+    color: white;
+}
+
+@media (max-width: 800px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>COLLEGE ACTIVITY HUB</h1>
+    <p>Explore College Life</p>
+</header>
+
+<nav>
+    <a href="#home">Home</a>
+    <a href="#activities">Activities</a>
+    <a href="#student">Student</a>
+</nav>
+
+<main>
+
+    <div class="info" id="student">
+        <h3>Student Details</h3>
+        <p>Name:Juhi Singh</p>
+        <p>Roll Number: 2610990878</p>
+        <p>Group: G11</p>
+    </div>
+
+    <div class="welcome" id="home">
+        <h2>Welcome to College Activity Hub</h2>
+        <p>Learn, Enjoy and Participate!</p>
+    </div>
+
+    <h2 class="title" id="activities">Our Activities</h2>
+
+    <div class="cards">
+
+        <div class="activity">
+            <h3>Music</h3>
+            <p>Enjoy music events.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="activity">
+            <h3>Sports</h3>
+            <p>Play different games.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="activity">
+            <h3>Coding</h3>
+            <p>Improve coding skills.</p>
+            <button>Explore</button>
+        </div>
+
+        <div class="activity">
+            <h3>Dance</h3>
+            <p>Enjoy dance events.</p>
+            <button>Explore</button>
+        </div>
+
+    </div>
+</main>
+
+<footer>
+    Chitkara University |Juhi Singh | G11
+</footer>
+
+</body>
+</html>
