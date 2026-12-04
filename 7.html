@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Admission Form</title>
+</head>
+
+<body bgcolor="#FFF1D6" text="#704214">
+
+<center>
+    <h1><font color="#C47700">STUDENT ADMISSION FORM</font></h1>
+    <h2>Chitkara University</h2>
+</center>
+
+<hr color="orange">
+
+<form>
+
+    <h3>Enter Your Details</h3>
+
+    Full Name:
+    <input type="text" placeholder="Your name"
+    required minlength="3" maxlength="30"><br><br>
+
+    Date of Birth:
+    <input type="date" required><br><br>
+
+    Student ID:
+    <input type="text" placeholder="10 digit ID"
+    pattern="[0-9]{10}" required><br><br>
+
+    Email:
+    <input type="email" placeholder="Enter email" required><br><br>
+
+    Password:
+    <input type="password" minlength="6"
+    maxlength="12" required><br><br>
+
+    Age:
+    <input type="number" min="16" max="30" required><br><br>
+
+    Mobile Number:
+    <input type="tel" pattern="[0-9]{10}"
+    placeholder="10 digit number" required><br><br>
+
+    <h3>Course Details</h3>
+
+    Select Course:
+    <select required>
+        <option value="">Choose Course</option>
+        <option>B.Tech</option>
+        <option>BBA</option>
+        <option>BCA</option>
+    </select><br><br>
+
+    Study Mode:
+    <input type="radio" name="mode" required> Regular
+    <input type="radio" name="mode"> Distance<br><br>
+
+    Address:<br>
+    <textarea rows="3" cols="30"
+    minlength="10" maxlength="100"
+    placeholder="Enter your address" required></textarea>
+
+    <br><br>
+
+    <input type="checkbox" required>
+    I agree to the given information.
+
+    <br><br>
+
+    <center>
+        <input type="submit" value="Submit Form">
+        <input type="reset" value="Reset">
+    </center>
+
+</form>
+
+<hr color="orange">
+
+<center>
+    <p>Chitkara University | Student Admission 2026</p>
+</center>
+
+</body>
+</html>
